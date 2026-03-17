@@ -1,0 +1,14 @@
+torch>=2.8.0
+torchvision
+opencv-python
+numpy
+pillow
+open3d
+matplotlib
+pandas
+openpyxl
+tqdm
+seaborn
+
+# MoGe2
+git+https://github.com/microsoft/MoGe.git
