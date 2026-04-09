@@ -105,7 +105,7 @@ def measure_single_img(directory: str, visualize: bool, run_inf: bool, x_crop: l
 # Funktionsaufruf
 if __name__ == "__main__":
     start_time = time.time()
-    dims = measure_single_img(directory=dir, visualize=visualize, run_inf=run_inf, x_crop=x_crop, y_crop=y_crop, pt1=pt1, pt2=pt2)
+    dims = measure_single_img(directory=dir, visualize=visualize, run_inf=run_inf, x_crop=x_crop, y_crop=y_crop, pt1=pt1, pt2=pt2, depth_pt1=depth_pt1, depth_pt2=depth_pt2)
     end_time = time.time()
     print("time elapsed: ", end_time - start_time)
 
